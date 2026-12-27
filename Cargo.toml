@@ -1,0 +1,17 @@
+[package]
+name = "cellos-attestation"
+version = "0.1.0"
+edition = "2021"
+license = "MPL-2.0"
+authors = ["DXSL"]
+description = "Allocation-free no_std DICE-style CDI derivation (HKDF-SHA256) and fixed-width P-256 attestation token wire format"
+repository = "https://github.com/dxsl-org/cellos-attestation"
+readme = "README.md"
+keywords = ["no-std", "dice", "attestation", "p256", "cryptography"]
+categories = ["no-std::no-alloc", "cryptography", "embedded"]
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[dependencies]
+p256 = { version = "0.13", default-features = false, features = ["ecdsa", "ecdh"] }
